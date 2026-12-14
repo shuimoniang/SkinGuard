@@ -1,0 +1,9 @@
+{
+ "G0":{"status":"PASS","evidence":["BRANCH_AUDIT.md","BASELINE_REPRODUCTION.json","ROLE_AUDIT.json"],"isolation":"directory only, preexisting untracked inputs"},
+ "G1":{"status":"PASS","evidence":["PREFLIGHT.json","regression.txt"],"panel":24},
+ "G2":{"status":"PASS","calibration_slots":356,"evidence":["CAL_AUDIT.json","INFERENCE_LOCK.json"]},
+ "G3":{"status":"PASS","held_slots":590,"evidence":["HELD_AUDIT.json","RANKING_SEAL.json","OPTIONAL_SEAL.json"]},
+ "G4":{"status":"PASS","evidence":["verification.txt","PAIRWISE.csv"],"H1":"FAIL","H2":"FAIL"},
+ "G5":{"status":"PARTIAL","stack":"EVALUATED","faircal":"SUPPORTED_GROUPS_ONLY","V-VI":"NOT_SUPPORTED","routing":"OFFLINE_REPLAY","explanations":"NOT_EVALUATED"},
+ "G6":{"status":"PASS","evidence":["regression.txt","verification.txt","FINAL_DECISION.json","FROZEN.json"],"decision":"PROMISING_NOT_READY"}
+}

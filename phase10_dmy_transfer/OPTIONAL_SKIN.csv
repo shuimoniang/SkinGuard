@@ -1,0 +1,17 @@
+arm,group,negative,fn,reviewed,hits
+T05,III–IV,73,21,21,13
+T05,I–II,134,58,57,33
+T05,V–VI,7,2,1,1
+T05,unknown,376,0,38,0
+R5,III–IV,73,21,19,11
+R5,I–II,134,58,57,32
+R5,V–VI,7,2,1,1
+R5,unknown,376,0,40,0
+R6,III–IV,73,21,21,14
+R6,I–II,134,58,55,32
+R6,V–VI,7,2,1,1
+R6,unknown,376,0,40,0
+R7,III–IV,73,21,22,12
+R7,I–II,134,58,56,33
+R7,V–VI,7,2,1,1
+R7,unknown,376,0,38,0

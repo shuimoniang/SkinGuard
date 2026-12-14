@@ -1,0 +1,10 @@
+Mon Dec 14 09:26:51 UTC 2026
+6ea3c488a7faff36be281a9688f010f813c0a89985d835719fd3576ce7334482  phase10_dmy_transfer/RANKING_SEAL.json
+d77a17bc18f610686315f7b492020c80cf1b6dead447100943dd6c130c6c2f96  phase10_dmy_transfer/OPTIONAL_SEAL.json
+729c5aa0129234f68b93f4abd3a144085d5e47c0a08e196c038bf06187ee508b  phase10_dmy_transfer/BRIEF_AUDIT.json
+ef43ecdcaa5ff4b28f63e6817cbd4fa9dfd92ccf18bc298898be6062e3e4573f  scripts/phase10_supplement.py
+46eb372b7c42c4023fe4a27ef8e68bee92b7ac03d206c36ba20cd95327c02633  scripts/verify_phase10_transfer.py
+Verified frozen queues and metrics 67 arms 22 paired contrasts
+Independent verification passed 67 arms 22 paired contrasts, 2200 draws
+Verified frozen queues and metrics 67 arms 22 paired contrasts
+Independent verification passed 67 arms 22 paired contrasts, 2200 draws

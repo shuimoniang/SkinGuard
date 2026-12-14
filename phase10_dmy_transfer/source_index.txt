@@ -1,0 +1,55 @@
+02a051d:docs/PHASE10_MIRROR_DESIGN.md c55bbfd1a6a41b8389f0c8efe6aebd5c5b16f556 4672 
+02a051d:docs/SkinGuard_迭代改进方案与实测报告.md b358bfca431c69caca76ace96418b8f141f8e91c 16065 
+02a051d:docs/CLEANUP_PHASE10.md bb4de361d56ef7d144007c95b676e2d7557c33ee 2149 
+02a051d:src/skinguard/vlm_audit.py 95e6d5b870432f6aeca4cb520964fe1535da8940 18659 _to_rgb@51 preprocess_image@61 peri_lesional_ita_stats@86 estimate_peri_lesional_ita@125 _call_with_logprobs@159 _extract_ab_logprobs@175 _image_messages@212 vlm_logodds_score@224 llm_old_discrete_score@258 _parse_review_priority@291 _parse_json_object@307 vlm_grounded_brief@315 _caserag_messages@368 vlm_caserag_logodds_score@387 vlm_anchored_skin_tone@430
+02a051d:scripts/phase10_ddi_benchmark.py a855c5dadab5464c9c7d9f4e1761792b4e8efc3a 57896 load_clean_split@64 _tta_views@95 extract_or_load_embeddings@101 _balanced_weights@157 fit_vision_head@166 fit_stack_on_train@203 _l2_norm@233 combined_norm_vecs@238 compute_knn_logits@244 fit_vision_skin_tone_estimator@266 select_train_anchors@299 retrieve_refs@313 _call_with_backoff@366 _cached_call@390 compute_auto_ita_audit@396 group_aurocs@451 fit_cal45_fusion@462 compute_faircal_offsets@562 apply_faircal@575 find_spec80_operating_point@580 evaluate_arms@602 paired_bootstrap_delta@694 generate_top_k_briefs@721 plot_comparison@772 main@874
+02a051d:src/skinguard/llm_client.py 6cc3bc9174f0adaf539df06b37d1ea2b38ed0f87 3033 load_env@18 settings@34 chat_completion@43
+02a051d:tests/test_vlm_audit.py 9bb3d8ebfcb6f0fe4996bd746066c0e5e0b43085 12499 configured@16 install_transport@22 _lp_resp@35 test_preprocess_rgba_compositing_crop_resize_and_exif_strip@48 test_estimate_peri_lesional_ita_groups_and_unreliable@77 test_jsonl_cache_roundtrip@90 test_vlm_logodds_symmetric_logsumexp_and_cache@99 test_vlm_logodds_top_k_fallback_censoring_and_abstain@143 test_old_discrete_and_grounded_brief_mock@178 test_vlm_caserag_logodds_score_and_cache@219 test_vlm_anchored_skin_tone_and_cache@270
+02a051d:tests/test_llm_client.py bbe70c723681709683ad4f8216333ae8c092ed0e 5498 configured@11 install_transport@17 ok_body@30 test_load_env_skips_comments_and_blanks@41 test_load_env_missing_file_returns_empty@47 test_settings_prefers_environment_over_file@51 test_chat_completion_sends_expected_request_and_parses@59 test_multimodal_content_is_forwarded_verbatim@87 test_logprobs_request_and_parse@107 test_top_logprobs_ignored_without_logprobs@129 test_missing_credentials_raise@143 test_http_error_is_raised@151
+02a051d:phase10/cal45_diagnostics.json 1e6104764a6ab48050f44addb029fd37c058f060 1874 
+02a051d:phase10/round2_diagnostics.json f5748bd81a5e7c5b79899e3eb99dd6d0380661d0 3758 
+02a051d:phase10/ddi_benchmark_summary.csv 6419c2c5df5d0ab29953c2e2e6c2775aaab0f578 1562 
+02a051d:phase10/ddi_skin_tone_breakdown.csv 0cc838de8eaaba7adbc1e922c4c237f7046896b1 7963 
+02a051d:phase10/preflight_gate.json 2280e3584eff96e5763be4a85e10cbfff3272db5 3222 
+02a051d:phase10/ddi_test_predictions.csv 7fea9a2335a3628453b5fbdf3d8d92b84237eee4 48564 
+HEAD:phase6/P0/P0_ACCEPTANCE.md 07b7bc6459b4f0eb42df3cbb3c48a47ccf6b80df 3440 
+HEAD:phase6/P0/AGENT_REVIEW_PHASE6_P0.md 9d2fdb2ad4f28e45007d35c0079bd05ac092adde 11758 
+HEAD:phase6/P0/frozen.json 7750cb91f8b05ad05e863e7d3153e1b26ddc92b4 9485 
+HEAD:phase6/P0/selection_lock.json f121101b049418a39f7fc606458c535c2df7b8bc 5927 
+HEAD:phase7/P1/AGENT_REVIEW_PHASE7_P1.md de8337c3ad0558165b8322567a5571bab6bc3045 4182 
+HEAD:phase7/P1/P1_PROTOCOL_LOCK.json 3bca22014f930b8aeb5d47c7ad7ce4efaa63e9ac 3427 
+HEAD:phase7/P1/P1_FROZEN.json 7996c8c5479c332797ab370b969bf58e1d283528 7364 
+HEAD:phase8/P1_repair/AGENT_REVIEW_PHASE8_P1.md 37b05f7d9d2a6cfff8ed79f51f0c227a7e3959f6 3481 
+HEAD:phase8/P1_repair/P8_FROZEN.json 1e4b77b7f51062d49e194ff009a2ba19bfd25d3d 10016 
+HEAD:phase9/Final_rescue/AGENT_REVIEW_PHASE9.md 911828f1ec7acdcdba3bb37873e441cf1c08439a 4567 
+HEAD:phase9/Final_rescue/P9_PROTOCOL_LOCK.json 5fe567e4d60152affa0cbfcc3d937734d00f66c2 4160 
+HEAD:phase9/Final_rescue/P9_ACCEPTANCE.md 0d27ac70dd5469c5c3892dd5610394b882f80ea4 1613 
+HEAD:phase9/Final_rescue/P9_FROZEN.json 19118761e3513e490366888fa928566a67450839 4446 
+HEAD:phase9/Final_rescue/P9_SELECTION_LOCK.json 0183c22a1d74609783d1be0c4e3a2754846b9c3a 4630 
+HEAD:phase9/Final_rescue/P9_PRIMARY_LOCK.json e8472a94be8aa46add31313b9aa4f9baf708a9a6 2705 
+HEAD:phase9/Final_rescue/P9_FUSION.csv e37513320eb963229beac736e7a2f1b05d43cd4b 6215 
+HEAD:phase9/Final_rescue/P9_FOLDS.csv 66bbb783415eba4ba0c6fec8f00240b768e96b6c 20888 
+HEAD:phase9/Final_rescue/P9_PAIRWISE.csv 4705ab1add65e25fd4cdd86f8a00409f4a2dc68b 7033 
+HEAD:phase9/Final_rescue/P9_K_CURVES.csv 488efbd6800f7248c4d6f240e3122dc38676522f 7099 
+HEAD:phase9/Final_rescue/P9_SKIN_SUMMARY.csv 26cb726ce1ad80c40def55d306e879c065686dba 7562 
+HEAD:phase9/Final_rescue/P9_VISUAL_SIGNAL.csv 25e76b8e8d55d57ba0ee9ff09d5055f038d4d955 498 
+HEAD:phase9/Final_rescue/P9_REPRODUCTION.md 09b7c3155ae3b5c6420a34e39aa6c32ca84f3dd7 2695 
+HEAD:scripts/phase4_nested.py de386452de412e0cfe38a9f7ed2213f5540c4097 9627 inputs@23 by_indices@32 train_and_score@36 prepare@47 bank@114
+HEAD:scripts/phase7_roles.py e8ff129fc67bbbd22a0779897d567b2da60eaa69 1261 split@5 cohort@15
+HEAD:scripts/phase7_common.py 5dd60a4a10242c75a139a26b50b6656f66407244 4475 read@19 load@23 encode@27 sha@31 fp@35 filehash@39 seal@43 table@54 order@67 register@71
+HEAD:scripts/phase7_baselines.py b5628bd193e0c3e61f96ed1754d22409c0b58276 7079 slot@16 evidence@20 mentions@31 static@37 features@42 replay@56 fit_predict@60 choose@88 main@108
+HEAD:scripts/phase8_images.py 7ce59261acb577b54d3b5d775242a36b0e40ac43 1835 photo@12 run@29
+HEAD:scripts/phase9_core.py 8fcc9e14510cce598744fbd3f0306f95e07c163c 3711 now@19 check@23 remote@29 slot@33 table@37 mismatch@44
+HEAD:scripts/phase9_prepare.py eda25271505c688c58a1c8c978368c959359f74c 1996 prepare@11
+HEAD:scripts/phase9_gpu.py ee944df8b183fee2004aec0332ef1459cf78f4f2 3059 run@7
+HEAD:scripts/phase9_signal.py 73b2c64b62d00cdfad6b1291c937d66151734dab 2665 align@7 audit@12
+HEAD:scripts/phase9_oof.py 4d7309abd6d20d1cd3a7e83c5e505d2c7e21f613 2525 deep@10
+HEAD:scripts/phase9_refs.py 5e5ac67e0e885673b90f8f054761893d9960ecff 3074 predict@8 build@29
+HEAD:scripts/phase9_select.py 842a5a3a6e1507fe9ef213acfbf2ad459dde8591 5825 ranks@12 fusion@16 metric@39 splitfit@44 gate@73 queues@88 main@109
+HEAD:scripts/phase9_evaluate.py 3f16d42be96e132c707f8287ae57f1b2658a0cc7 3911 evaluate@8
+HEAD:scripts/verify_phase9.py 2190f54d69e7c6038cf02c460977ae50e8dd6639 9751 read@16 compare@21 signal@32 roles@68 independent@111 verify@175 private@208
+HEAD:src/skinguard/vision.py 526439ebdf0cee46abd7a43d201e281ab0531266 19348 model_status@41 get_device@47 load_encoder@53 subprocess_revision@71 preprocess@78 preview@82 read_image@89 quality@99 features@106 batch_prepare@117 transform_ready@122 ready_features@129 cached_manifest@137 manifests@141 artifact_version@148 embed@153 save_joblib@193 matrix@199 get_embeddings@207 load_artifact@214 train@220 calibration_point@242 calibrate@262 cached_artifact@282 fitted@286 raw_logits@296 predict@300 real_cases@322 probe_images@335 ceil_margin@357 runtime_capabilities@361 manifest_row@366 image_path@373 tool_version@393 real_tool@398 update_risk@446 gain_function@452 prepare_vision@457
+HEAD:src/skinguard/data.py 7742f1b78a06c7f58ac9376e3608a3a80a21add1 10830 digest@23 write_json@27 assign_splits@34 skin_group@80 check_image@90 prepare@110 ddi_index@222 load_json@239
+HEAD:src/skinguard/phase4_development.py 3051d9f409986dae3a01305981238d0bf530f1f1 3490 verify_roles@12 group_folds@23 main_budget@39 evaluate@43
+HEAD:src/skinguard/phase6_heads.py 7a19747d69d821cbfbf802520eed80409b482194 5556 logit@17 features@22 linear@30 offset_head@38 fit_heads@74
+HEAD:src/skinguard/phase3_monet.py 7936f13a962fd41e5c536a13db3bd0af2c54e841 8946 assets_directory@34 available@45 concept_registry@58 sha_file@66 provenance@74 load_encoder@117 observation@145 unavailable@173 run_monet@190

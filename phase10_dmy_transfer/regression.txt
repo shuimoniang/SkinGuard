@@ -1,0 +1,13 @@
+verify_phase6 exit=0
+fa58fef267620003920a63b9cc28f09d3b5e3320d15f5d1162433534254a1a9d  .runtime/phase10_dmy_transfer/verify_phase6.log
+verify_phase7_p1 exit=0
+e6c34cb1cdcda867f0c514432e3df6291c2ea2a52a3df138c9c063bd8d4b940a  .runtime/phase10_dmy_transfer/verify_phase7_p1.log
+verify_phase8 exit=0
+6c2c3ad63636851ba4a6e2024b498d67c0d1fc970289f40bd33c3fd69b1aece4  .runtime/phase10_dmy_transfer/verify_phase8.log
+verify_phase9 exit=0
+ab7ab8f275eaa5492b9d9fd963ab760f59002821433542c1d6e9b9b020e66792  .runtime/phase10_dmy_transfer/verify_phase9.log
+PYTHONPATH=src:scripts .runtime/clean-cpu-venv/bin/python -B scripts/phase6_regression.py exit=0
+187 passed, 1 warning, 19 subtests passed in 17.98s
+Final post-evaluation rerun, exit 0 for verify_phase6, verify_phase7_p1, verify_phase8 and verify_phase9.
+Final scripts/phase6_regression.py exit 0, including cache and optional projection tests.
+189 passed, 1 warning, 19 subtests passed in 6.41s

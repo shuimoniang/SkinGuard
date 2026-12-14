@@ -1,0 +1,1 @@
+{"ab_corr":0.705434053328879,"changed":{"R2":24,"R3":21,"R4":24},"exploratory_order_target":true,"max_legacy_delta":0.375,"max_repeat_delta":0.0,"max_tokens":1117,"passed":true,"peak_bytes":[8324060672,15171638784],"physical_sequences":384,"queries":24,"reference_reverse_corr":0.8551986559250054,"tokens":333640}
