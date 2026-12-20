@@ -1,0 +1,9 @@
+/cache/
+/*.npz
+/*.json
+/*.log
+/attempts
+/calibrated.csv
+/paths.csv
+/SHA256SUMS
+/__pycache__/

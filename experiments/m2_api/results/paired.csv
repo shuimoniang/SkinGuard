@@ -1,0 +1,7 @@
+control,stage,n,fixed,harmed,net,low,high
+baseline,initial,651,8,3,5,-1.0,11.0
+baseline,gray,602,8,5,3,-4.0,10.0
+baseline,extra,600,5,5,0,-6.0,6.0
+P0_only,initial,651,0,0,0,0.0,0.0
+P0_only,gray,604,1,4,-3,-8.0,1.0
+P0_only,extra,601,1,4,-3,-8.0,1.0
